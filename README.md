@@ -289,7 +289,7 @@ Dashboard screenshots are included in the repository.
 
 ### Workflow
 
-![workflow](workflow_.jpeg)
+![workflow](workflow.jpeg)
 
 ---
 
